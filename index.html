@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Apexify Technologies - Digital Experience</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+    body { font-family: 'Inter', sans-serif; }
+    .hero-bg { background: linear-gradient(135deg, #0F172A 0%, #1E2937 100%); }
+    .card-hover { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+    .card-hover:hover { transform: translateY(-15px) scale(1.03); box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.4); }
+    .nav-link { position: relative; }
+    .nav-link:after { content: ''; position: absolute; bottom: -2px; left: 0; width: 0; height: 2px; background: #6366F1; transition: width 0.3s; }
+    .nav-link:hover:after { width: 100%; }
+  </style>
+</head>
+<body class="bg-slate-950 text-white">
+
+  <!-- HEADER -->
+  <header class="fixed top-0 w-full z-50 bg-slate-950/90 backdrop-blur-lg border-b border-slate-800">
+  <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+
+    <!-- Logo - Left side -->
+    <h1 class="text-3xl font-bold text-indigo-400 shrink-0">
+      Apexify<span class="text-white">.</span>
+    </h1>
+
+    <!-- Navigation - Perfectly centered -->
+    <nav class="hidden md:flex gap-8 lg:gap-10 xl:gap-12 text-lg justify-center flex-1">
+      <a href="#home"     class="nav-link hover:text-indigo-400 transition">Home</a>
+      <a href="#about" class="nav-link hover:text-indigo-400 transition">About us</a>
+      <a href="#services"class="nav-link hover:text-indigo-400 transition">Services</a>
+      <a href="#portfolio"    class="nav-link hover:text-indigo-400 transition">Portfolio</a>
+      <a href="#contact"  class="nav-link hover:text-indigo-400 transition">Contact</a>
+    </nav>
+
+   
+
+    <!-- Mobile Hamburger - only on small screens -->
+    <button id="mobile-btn" class="md:hidden text-3xl text-white">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+  </div>
+</header>
+
+  <!-- HERO -->
+  <section id="home" class="hero-bg min-h-screen flex items-center pt-20">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+      <div class="space-y-8">
+        <h2 class="text-6xl md:text-7xl font-bold leading-tight">
+          Digital <span class="text-indigo-400">Experience</span>
+        </h2>
+        <p class="text-xl text-slate-300 max-w-lg">
+          Transforming ideas into impactful digital experiences with custom websites, apps, and designs tailored to your success.
+        </p>
+        <div class="flex gap-4">
+          <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})"
+            class="bg-white text-black px-10 py-4 rounded-2xl font-semibold text-lg hover:scale-105 transition">
+            Get Started
+          </button>
+          <button onclick="document.getElementById('portfolio').scrollIntoView({behavior:'smooth'})"
+            class="border border-white px-10 py-4 rounded-2xl font-semibold text-lg hover:bg-white/10 transition">
+            See Our Work
+          </button>
+        </div>
+        <div class="flex gap-12 pt-8">
+          <div>
+            <h3 class="text-5xl font-bold">04</h3>
+            <p class="text-slate-400">Years Experience</p>
+          </div>
+          <div>
+            <h3 class="text-5xl font-bold">276</h3>
+            <p class="text-slate-400">Completed Projects</p>
+          </div>
+        </div>
+      </div>
+      <div class="relative">
+        <img src="images/hero.jpg" alt="Hero" class="rounded-3xl shadow-2xl"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-24 bg-slate-900">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16">
+      <div>
+        <h2 class="text-5xl font-bold">About our company</h2>
+        <p class="mt-10 text-lg leading-relaxed text-slate-300">
+          <b>Empowering businesses with creative, reliable, and innovative digital solutions.</b><br><br>
+With years of experience and a knack for creative problem-solving, our team brings together diverse skills and expertise. We pride ourselves on creating visually engaging and technically robust digital experiences that not only meet but exceed expectations. From the first conversation to final launch and beyond, Apexify Technologies is here to support your growth journey with a client-centric approach, tailored solutions, and unwavering commitment to quality.        </p>
+      </div>
+      <div class="space-y-8">
+        <div class="flex gap-6">
+          <div class="w-16 h-16 bg-indigo-600 rounded-2xl flex items-center justify-center text-3xl">🚀</div>
+          <div>
+            <h4 class="font-semibold text-2xl">Dedicated Project Managers</h4>
+            <p class="text-slate-400">One dedicated manager per project. With years of experience and a knack for creative problem-solving, our team brings together diverse skills and expertise. We pride ourselves on creating visually engaging and technically robust digital experiences that not only meet but exceed expectations. From the first conversation to final launch and beyond, Apexify Technologies is here to support your growth journey with a client-centric approach, tailored solutions, and unwavering commitment to quality.<br/>With years of experience and a knack for creative problem-solving, our team brings together diverse skills and expertise. We pride ourselves on creating visually engaging and technically robust digital experiences that not only meet but exceed expectations.</p>
+          </div>
+        </div>
+        <!-- more features -->
+      </div>
+    </div>
+  </section>
+  <!-- SERVICES -->
+  <section id="services" class="py-24 bg-slate-900">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-5xl font-bold text-center mb-4">Our Services</h2>
+      <p class="text-center text-slate-400 text-xl mb-16">Digital solutions tailored for your success.</p>
+      
+      <div class="grid md:grid-cols-3 gap-8" id="services-grid">
+        <!-- Services populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO with FILTERS + LIGHTBOX -->
+  <section id="portfolio" class="py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-5xl font-bold text-center mb-4">Our Latest Work</h2>
+      <p class="text-center text-slate-400 mb-12">Explore our creative projects</p>
+
+    
+
+      <div class="grid md:grid-cols-3 gap-8" id="portfolio-grid">
+        <!-- JS populated -->
+      </div>
+    </div>
+  </section>
+
+  
+
+  <!-- TESTIMONIALS with Next/Prev -->
+  <section class="py-24 bg-slate-950">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-5xl font-bold mb-16">What Our Clients Say</h2>
+      <div id="testimonial-slider" class="relative">
+        <!-- JS populated -->
+      </div>
+      <div class="flex justify-center gap-6 mt-12">
+        <button onclick="prevTestimonial()" class="w-14 h-14 border border-slate-600 rounded-full flex items-center justify-center hover:bg-slate-800"><i class="fa-solid fa-arrow-left"></i></button>
+        <button onclick="nextTestimonial()" class="w-14 h-14 border border-slate-600 rounded-full flex items-center justify-center hover:bg-slate-800"><i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-24 bg-slate-900">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16">
+      <div>
+        <h2 class="text-5xl font-bold">Have Questions?</h2>
+        <p class="text-2xl mt-6">Reach out to our team, and let’s bring your vision to life.</p>
+      </div>
+      <form class="space-y-8">
+        <input type="text" placeholder="Your Name" class="w-full bg-slate-800 border border-slate-700 rounded-2xl px-8 py-6 text-lg"/>
+        <input type="email" placeholder="Email Address" class="w-full bg-slate-800 border border-slate-700 rounded-2xl px-8 py-6 text-lg"/>
+        <textarea placeholder="Your Message" rows="5" class="w-full bg-slate-800 border border-slate-700 rounded-2xl px-8 py-6 text-lg"></textarea>
+        <button class="w-full bg-indigo-600 py-6 text-xl font-semibold rounded-2xl hover:bg-indigo-500 transition">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <!-- --------------------- FOOTER (exact match from your screenshot) --------------------- -->
+<footer class="bg-gradient-to-b from-slate-900 to-slate-950 pt-16 pb-8 relative overflow-hidden">
+  <!-- Background shapes/gradients (purple blob left side) -->
+  <div class="absolute inset-0 opacity-30 pointer-events-none">
+    <div class="absolute -bottom-40 -left-40 w-96 h-96 bg-gradient-to-br from-purple-600 via-indigo-500 to-pink-500 rounded-full blur-3xl"></div>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-6 relative z-10">
+    <div class="grid md:grid-cols-2 gap-12 mb-16">
+      <!-- Left: Logo + Description + Social -->
+      <div class="space-y-8">
+        <div class="flex items-center gap-4">
+          <!-- Logo (mountain icon with gradient) - use emoji or your image -->
+          <div class="text-6xl font-bold bg-gradient-to-br from-purple-400 to-indigo-400 bg-clip-text text-transparent">▲</div>
+          <h3 class="text-4xl font-bold bg-gradient-to-r from-purple-400 via-pink-400 to-indigo-400 bg-clip-text text-transparent">pexify</h3>
+        </div>
+
+        <p class="text-lg text-slate-300 max-w-md leading-relaxed">
+          Are off under folly death writter transforming cold regular. Almost do am or limits of hearts.
+        </p>
+
+        <!-- Social Icons -->
+        <div class="flex gap-6">
+          <a href="#" class="text-3xl text-slate-400 hover:text-purple-400 transition"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="text-3xl text-slate-400 hover:text-purple-400 transition"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" class="text-3xl text-slate-400 hover:text-purple-400 transition"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <!-- Right: Two Columns - Company + Contact Info -->
+      <div class="grid grid-cols-2 gap-12">
+        <!-- Company Links -->
+        <div>
+          <h4 class="text-2xl font-bold text-white mb-6">Company</h4>
+          <ul class="space-y-4 text-slate-400">
+            <li><a href="#home" class="hover:text-purple-400 transition">Home</a></li>
+            <li><a href="#about" class="hover:text-purple-400 transition">About Us</a></li>
+            <li><a href="#services" class="hover:text-purple-400 transition">Services</a></li>
+            <li><a href="#portfolio" class="hover:text-purple-400 transition">Portfolio</a></li>
+            <li><a href="#contact" class="hover:text-purple-400 transition">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div>
+          <h4 class="text-2xl font-bold text-white mb-6">Contact Info</h4>
+          <ul class="space-y-6 text-slate-400">
+            <li>
+              <strong>ADDRESS:</strong><br>
+              Coming Soon
+            </li>
+            <li>
+              <strong>EMAIL:</strong><br>
+              <a href="mailto:info@apexifytechnologies.com" class="hover:text-purple-400 transition">info@apexifytechnologies.com</a>
+            </li>
+            <li>
+              <strong>PHONE:</strong><br>
+              +1 (682) 600-4502
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Gradient Banner -->
+    <div class="bg-gradient-to-r from-indigo-900 via-purple-900 to-pink-900 rounded-3xl p-10 md:p-16 text-center md:text-left relative overflow-hidden">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-8 relative z-10">
+        <div class="flex items-center gap-6">
+          <div class="text-7xl font-bold bg-gradient-to-br from-purple-300 to-pink-300 bg-clip-text text-transparent drop-shadow-lg">▲</div>
+          <h3 class="text-5xl font-bold bg-gradient-to-r from-purple-300 via-pink-300 to-indigo-300 bg-clip-text text-transparent">pexify</h3>
+        </div>
+
+        <p class="text-xl md:text-2xl text-purple-200 max-w-2xl leading-relaxed">
+          Are off under folly death writter transforming cold regular. Almost do am or limits of hearts.
+        </p>
+      </div>
+
+      <!-- Subtle overlay glow -->
+      <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent pointer-events-none"></div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="text-center text-slate-500 mt-12 text-sm">
+      Copyright © 2023 Apexify. All Rights Reserved by Apexify
+    </div>
+  </div>
+</footer>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="hidden fixed inset-0 bg-black/90 z-[9999] flex items-center justify-center">
+    <div class="max-w-4xl w-full px-6">
+      <img id="lightbox-img" class="rounded-3xl w-full"/>
+      <button onclick="closeLightbox()" class="absolute top-10 right-10 text-4xl text-white">✕</button>
+    </div>
+  </div>
+
+  <script>
+    // Tailwind script already loaded
+    function initTailwind() { /* auto */ }
+
+    // Services Data
+    const services = [
+      {icon:"📱", title:"Application Design & Development", desc:"Building innovative applications for a seamless user experience."},
+      {icon:"🌐", title:"Website Design & Development", desc:"Creating impactful, user-friendly websites that elevate your brand."},
+      {icon:"📈", title:"Digital Marketing & SEO", desc:"Boosting your online presence with targeted strategies."},
+      {icon:"🎨", title:"Graphic Design", desc:"Designing visuals that capture attention and communicate your brand."},
+      {icon:"🔖", title:"Logo Design", desc:"Crafting memorable logos that define your brand identity."},
+      {icon:"🛠️", title:"Maintenance & Support", desc:"Ensuring your digital solutions stay secure and up-to-date."}
+    ];
+
+    function renderServices() {
+      const container = document.getElementById('services-grid');
+      services.forEach(s => {
+        container.innerHTML += `
+          <div class="bg-slate-800 p-10 rounded-3xl card-hover text-center">
+            <div class="text-7xl mb-6">${s.icon}</div>
+            <h3 class="text-2xl font-semibold mb-3">${s.title}</h3>
+            <p class="text-slate-400">${s.desc}</p>
+          </div>`;
+      });
+    }
+
+    // Portfolio Data (with categories)
+    const portfolioItems = [
+      {id:1, cat:"web", img:"images/web.webp", title:"Tappedinn Web"},
+      {id:2, cat:"app", img:"images/therapy.webp", title:"7 Sunny Days Bilingual Therapy"},
+      {id:3, cat:"design", img:"images/business.jpg", title:"Quick Startup Business"},
+      {id:4, cat:"web", img:"images/solutions.jpg", title:"Effective Solutions"},
+      {id:5, cat:"app", img:"images/quick.jpg", title:"Quick Startup Business"},
+      {id:6, cat:"design", img:"images/marketing.jpg", title:"Marketing Management"}
+    ];
+
+    function renderPortfolio(filter = 'all') {
+      const container = document.getElementById('portfolio-grid');
+      container.innerHTML = '';
+      portfolioItems.forEach(item => {
+        if (filter === 'all' || item.cat === filter) {
+          container.innerHTML += `
+            <div class="group relative overflow-hidden rounded-3xl cursor-pointer" onclick="openLightbox('${item.img}')">
+              <img src="${item.img}" class="w-full h-full object-cover transition-all duration-500 group-hover:scale-110"/>
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex items-end p-8">
+                <h4 class="text-2xl font-semibold">${item.title}</h4>
+              </div>
+            </div>`;
+        }
+      });
+    }
+
+    function filterPortfolio(cat) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active','bg-indigo-600'));
+      event.target.classList.add('active','bg-indigo-600');
+      renderPortfolio(cat);
+    }
+
+    // Lightbox
+    function openLightbox(src) {
+      document.getElementById('lightbox').classList.remove('hidden');
+      document.getElementById('lightbox-img').src = src;
+    }
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.add('hidden');
+    }
+
+    // Testimonials Carousel
+    let currentTestimonial = 0;
+    const testimonials = [
+      {text:"Awesome and detailed work...", name:"Eric Moore", role:"Owner"},
+      {text:"They did a fantastic job!", name:"Carri Chicurel", role:"Business Owner"},
+      {text:"Apexify built a website for me...", name:"Brian Carter", role:"Marketing Manager"}
+    ];
+
+    function renderTestimonial() {
+      const slider = document.getElementById('testimonial-slider');
+      slider.innerHTML = `
+        <div class="bg-slate-800 p-12 rounded-3xl max-w-3xl mx-auto">
+          <p class="text-2xl italic">"${testimonials[currentTestimonial].text}"</p>
+          <div class="mt-10 flex items-center gap-4">
+            <div class="w-14 h-14 bg-indigo-600 rounded-full"></div>
+            <div>
+              <h4 class="font-bold">${testimonials[currentTestimonial].name}</h4>
+              <p class="text-slate-400">${testimonials[currentTestimonial].role}</p>
+            </div>
+          </div>
+        </div>`;
+    }
+
+    function nextTestimonial() {
+      currentTestimonial = (currentTestimonial + 1) % testimonials.length;
+      renderTestimonial();
+    }
+    function prevTestimonial() {
+      currentTestimonial = (currentTestimonial - 1 + testimonials.length) % testimonials.length;
+      renderTestimonial();
+    }
+
+    // Mobile Menu
+    document.getElementById('mobile-btn').addEventListener('click', () => {
+      alert('Mobile menu coming in next update 😉');
+    });
+
+    // Initialize everything
+    window.onload = () => {
+      renderServices();
+      renderPortfolio('all');
+      renderTestimonial();
+    };
+  </script>
+</body>
+</html>
